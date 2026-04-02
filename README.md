@@ -52,11 +52,11 @@ Switch roles via the dropdown in the topbar. Add/Edit/Delete buttons are disable
 - Smart observations panel with contextual tips
 
 ### Additional Features
-- 🌙 **Dark / Light Mode** toggle (persisted to localStorage)
-- 💾 **Data Persistence** – transactions and preferences saved in localStorage
-- 📱 **Fully Responsive** – collapsible sidebar on mobile, stacked cards
-- 📊 **Interactive Charts** with hover tooltips
-- ⚡ **Smooth animations** using CSS keyframes
+-  **Dark / Light Mode** toggle (persisted to localStorage)
+-  **Data Persistence** – transactions and preferences saved in localStorage
+-  **Fully Responsive** – collapsible sidebar on mobile, stacked cards
+-  **Interactive Charts** with hover tooltips
+-  **Smooth animations** using CSS keyframes
 
 ---
 
@@ -83,34 +83,6 @@ Uses **React Context API + useReducer** – a single `AppContext` holds:
 
 State changes persist to `localStorage` automatically.
 
-### Folder Structure
-```
-src/
-├── context/
-│   └── AppContext.jsx       # Global state (Context + Reducer)
-├── data/
-│   └── mockData.js          # 80+ mock transactions, categories, colors
-├── utils/
-│   └── calculations.js      # Pure functions for data processing
-├── components/
-│   ├── Sidebar.jsx
-│   ├── Topbar.jsx
-│   ├── SummaryCards.jsx
-│   ├── BalanceChart.jsx
-│   ├── SpendingPieChart.jsx
-│   ├── RecentTransactions.jsx
-│   ├── TransactionTable.jsx
-│   ├── AddTransactionModal.jsx
-│   └── InsightCards.jsx
-├── pages/
-│   ├── DashboardPage.jsx
-│   ├── TransactionsPage.jsx
-│   └── InsightsPage.jsx
-├── App.jsx
-├── main.jsx
-└── index.css               # Global styles + CSS variables
-```
-
 ### Design Decisions
 - **CSS Variables for theming** – single source of truth for colors, enables instant dark/light switch
 - **JetBrains Mono for numbers** – financial data reads cleaner with monospace
@@ -130,16 +102,3 @@ src/
 
 Includes **80+ transactions** across 6 months covering 12 categories:
 Food & Dining, Transport, Entertainment, Shopping, Healthcare, Utilities, Rent, Salary, Freelance, Investment, Education, Travel
-
----
-
-## 🎨 Design System
-
-| Element | Light | Dark |
-|---------|-------|------|
-| Background | #f8fafc | #070d1f |
-| Card | #ffffff | #0f1629 |
-| Border | #e2e8f0 | #1e2d4a |
-| Accent | #6366f1 | #818cf8 |
-| Success | #22c55e | #34d399 |
-| Danger | #ef4444 | #f87171 |
